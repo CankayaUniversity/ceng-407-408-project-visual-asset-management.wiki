@@ -13,6 +13,9 @@ Muhammed Turgut  201611691
 
 * [Literature review](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/wiki/A-Literature-Review-Of-Visual-Inventory-Management)
 
+* [Software Requirements Specifications]()
+
+* [Software Design Document]()
 
 
 
