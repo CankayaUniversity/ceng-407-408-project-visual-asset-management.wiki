@@ -11,19 +11,8 @@ Muhammed Turgut  201611691
 19/03/2017
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 TABLE OF CONTENT
+
 1.	Abstract
 2.	Introduction
 3.	Asset management system
