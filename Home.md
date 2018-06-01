@@ -11,7 +11,7 @@ Muhammed Turgut  201611691
 19/03/2017
 
 
-* [Literature review]
+* [Literature review](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/wiki/A-Literature-Review-Of-Visual-Inventory-Management)
 
 
 
