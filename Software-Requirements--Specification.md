@@ -19,7 +19,6 @@ Muhammed TURGUT 201611691
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/contents.png)
 
-
 ## 1. INTRODUCTION
 
 The introduction of the Visual Asset Management System provides an overview, purpose and scope of the project ,a glossary and references.
@@ -93,7 +92,7 @@ The system requires web browsers.( Google Chrome, Mozilla Firefox, Internet Expl
 
 ### 3.2.2 Admin Menu Use Case
 
-![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/3.2.2%20Admin%20Menu%20Use%20Case.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/3.2.2%20Admin%20men%C3%BC%20use%20case.png)
 
 1. Only admin shall register a staff , make changes asset in the room. and update a floor.
 
