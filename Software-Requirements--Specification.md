@@ -108,6 +108,66 @@ The system requires web browsers.( Google Chrome, Mozilla Firefox, Internet Expl
 ### 3.2 Functional Requirements
 ### 3.2.1 Login Page Use Case
 ### Use Case:
+
 • Login as Admin
 
 • Login as Staff
+
+![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/login%20page%20use%20case.png)
+
+1. A guest shall not start the system without Login.
+
+2. Admin and staff shall login to the system using their password.
+
+### 3.2.2 Admin Menu Use Case
+
+![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/3.2.2%20Admin%20Menu%20Use%20Case.png)
+
+1. Only admin shall register a staff , make changes asset in the room. and update a floor.
+
+### 3.2.3 Staff Menu Use Case 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/3.2.3%20Staff%20Menu%20Use%20Case.png)
+
+Staff shall not make change any assets in any classroom only can see where the item at.
+Staff can request a list of all assets.
+
+### 3.3 Performance Requirement
+
+Asset management system does not need extensive system requirements. Computers in today's technology will suffice. For instance;
+
+1. CPU: 2 GHZ
+2. GPU: 1 GB RAM
+3. RAM: 2 GB
+4. Operating System: Windows XP, Windows 7, Windows 8, Windows 10
+
+### 3.4 Software System Attributes
+
+### 3.4.1. Portability
+* The Visual Asset Management System can usable in pc devices.
+### 3.4.2. Performance
+* Relational database should be used. Because, it has more performance.
+* Staff, admin, and developer should connect less than 2 sec.
+* Building and floor lists should appear less than 2 sec.
+* The forms should create less than 5 sec.
+* Objects, which are not seen by staff and admin, should not be rendered unless the staff and admin sees the object.
+### 3.4.3 Usability
+* System can be used by a lot of companies and schools which have different quality and peoples thanks to easy to access all forms and usage.
+### 3.4.4 Adaptability
+* System should send information if any error occurs.
+* Weekly or monthly back-up should be taken.
+### 3.4.5 Scability
+* System can be used by multiple users.
+### 3.4.6 Security
+* Staff, admin, and developer usernames should not be the same.
+* Staff, admin, and developer passwords should contain numbers and characters with at least 6 characters long.
+* If the user does not take any process in the system within half an hour, due to timeout the user should login again.
+### 3.5 Safety Requirement
+Database update times should be recorded according to defined time periods. Access to the system must be recorded by all personnel and the administrator. Database connection should always controlled.
+
+## 4.References
+[1] “History: The Agile Manifesto”, agilemanifesto.org, 2018. [Online]. Available: http://agilemanifesto.org/history.html. [Accessed: 05-05-2018].
+
+[2] “Manifesto for Agile Software Development”, agilemanifesto.org, 2018. [Online]. Available: http://agilemanifesto.org/history.html. [Accessed: 05-05-2018].
+
+
