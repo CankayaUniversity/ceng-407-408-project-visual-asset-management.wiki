@@ -98,7 +98,7 @@ The system requires web browsers.( Google Chrome, Mozilla Firefox, Internet Expl
 
 ### 3.2.3 Staff Menu Use Case 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/3.2.3%20Staff%20Menu%20Use%20Case.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/staff%20men%C3%BC%20use%20case.png)
 
 Staff shall not make change any assets in any classroom only can see where the item at.
 Staff can request a list of all assets.
