@@ -1,11 +1,12 @@
-  ## CANKAYA UNIVERSITY
+  ![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/cankaya.png)
 
 
+# Visual Asset Management System
 
-## Software Requirements  Specification
+
+# Software Requirements  Specification
 
 
-## Visual Asset Management System
 
 Merve ŞANLI 201411057
 
@@ -16,36 +17,7 @@ Muhammed TURGUT 201611691
 5/5/2018
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/contents.png)
 
 
 ## 1. INTRODUCTION
