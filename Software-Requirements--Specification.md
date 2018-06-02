@@ -136,7 +136,7 @@ Asset management system does not need extensive system requirements. Computers i
 ### 3.5 Safety Requirement
 Database update times should be recorded according to defined time periods. Access to the system must be recorded by all personnel and the administrator. Database connection should always controlled.
 
-## 4.References
+## 4. References
 [1] “History: The Agile Manifesto”, agilemanifesto.org, 2018. [Online]. Available: http://agilemanifesto.org/history.html. [Accessed: 05-05-2018].
 
 [2] “Manifesto for Agile Software Development”, agilemanifesto.org, 2018. [Online]. Available: http://agilemanifesto.org/history.html. [Accessed: 05-05-2018].
