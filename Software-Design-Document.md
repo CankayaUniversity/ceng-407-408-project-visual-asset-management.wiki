@@ -421,6 +421,38 @@ Location Table holds the location information of assets. It has attributes such 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/3.1%20Block%20diagram%20sdd.png)
 
+###### Figure 3 Use Case Diagram of the Project
+
+### 3.2 Brief description of the block diagram
+As we illustrated from the block diagram, there are 7 main components and their sub-components of the system. The main components are listed below:
+
+### 3.2.1 Login Design
+Login design provides to enter the website to make operations by their user type(Admin or staff).
+
+### 3.2.2 Registration Design
+Registration design provides to sign in attributes for staff. However , only admin can enter informations to register a staff.
+
+### 3.2.3 Asset Operations Design
+Asset operations provides Admin to make changes like adding or removing assets. It has 2 sub-components these are add an asset and remove an asset.
+
+### 3.2.4 Show Operation Design
+Show operation provides to observe assets from a specific floor or room to admin or staff.
+
+### 3.2.5 Update Operations Design
+Update operations provides to make changes about room plans or floor plans when a  
+
+### 3.2.6 Choose Operations Design
+Choose operations provides Admin and Staff to choose a specific floor or room.
+
+### 3.2.7 List Operations Design
+List operation has only one sub-component that provides a list of all assets for Admin and Staff.
+
+## 4. References
+[1].”Learn ASP .Net web application framework”.[Online].Available: https://www.tutorialspoint.com/asp.net/asp.net_tutorial.pdf [Accessed:21-May-2018].
+
+[2].” Metrajlı Stok Kontrol”. [Online].Available: https://stokprogrami.files.wordpress.com/2017/03/final-report.pdf. [Accessed : 21-May-2018]
+
+
 
 
 
