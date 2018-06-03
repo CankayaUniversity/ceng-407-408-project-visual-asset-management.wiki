@@ -600,7 +600,7 @@ Choose operations provides Admin and Staff to choose a specific floor or room.
 ### 3.2.7 List Operations Design
 List operation has only one sub-component that provides a list of all assets for Admin and Staff.
 
-## D.REFERENCES
+## D. REFERENCES
 
 [1]. Vladimirou, A. and Kokkinaki, A., “Design and Development of School Assets Management System”, MIPRO 2013, May 20-24, 2013. Nicosia, Cyprus.
 
