@@ -15,7 +15,7 @@ Muhammed Turgut  201611691
 
 * [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/wiki/Software-Requirements--Specification)
 
-* [Software Design Document]()
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/wiki/Software-Design-Document)
 
 
 
