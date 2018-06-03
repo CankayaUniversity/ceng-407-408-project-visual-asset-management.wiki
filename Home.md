@@ -17,6 +17,8 @@ Muhammed Turgut  201611691
 
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/wiki/Software-Design-Document)
 
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/wiki/Project-Report)
+
 
 
 
