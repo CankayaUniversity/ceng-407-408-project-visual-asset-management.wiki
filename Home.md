@@ -22,7 +22,7 @@ Muhammed Turgut  201611691
 
 * [Website](https://irem391.wixsite.com/visualassetmansystem/documentations)
 
-*[Project Report.pdf](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/Project%20Report.pdf)
+* [Project Report.pdf](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/Project%20Report.pdf)
 
 
 
