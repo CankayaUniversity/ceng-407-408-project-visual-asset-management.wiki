@@ -24,11 +24,7 @@ Muhammed Turgut  201611691
 
 * [Project Report.pdf](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/Project%20Report.pdf)
 
-* [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/work_plan_asset-mane..png)
-
-* [workplan](https://docs.google.com/spreadsheets/d/1ygwz_VaIh5B36H6qzH-97tcTEstrUw-_4803X9KwayY/edit#gid=605771610)
-
-* [wp](https://drive.google.com/file/d/1pvg7bgtTbXqdKJP5RJcqZnX-8pn0QKYM/view)
+* [Work Plan](https://drive.google.com/file/d/1pvg7bgtTbXqdKJP5RJcqZnX-8pn0QKYM/view)
 
 
 
