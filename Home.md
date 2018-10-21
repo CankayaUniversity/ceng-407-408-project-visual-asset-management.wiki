@@ -28,7 +28,7 @@ Muhammed Turgut  201611691
 
 * [workplan](https://docs.google.com/spreadsheets/d/1ygwz_VaIh5B36H6qzH-97tcTEstrUw-_4803X9KwayY/edit#gid=605771610)
 
-
+* [wp](https://drive.google.com/file/d/1pvg7bgtTbXqdKJP5RJcqZnX-8pn0QKYM/view)
 
 
 
