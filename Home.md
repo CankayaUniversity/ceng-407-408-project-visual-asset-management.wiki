@@ -7,6 +7,8 @@ Merve Şanlı  201411057
 
 Muhammed Turgut  201611691
 
+Can Ergün 201611667
+
 
 19/03/2017
 
