@@ -26,7 +26,7 @@ Muhammed Turgut  201611691
 
 * [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/src/images/work_plan_asset-mane..png)
 
-* [workplan](https://docs.google.com/spreadsheets/d/1obLv2PK9VQHp1GAUCnTM2xSQlhdmB1-v-IaOKiCMcbY/edit#gid=223853095)
+* [workplan](https://docs.google.com/spreadsheets/d/1ygwz_VaIh5B36H6qzH-97tcTEstrUw-_4803X9KwayY/edit#gid=605771610)
 
 
 
