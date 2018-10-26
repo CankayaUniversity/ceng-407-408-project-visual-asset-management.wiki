@@ -28,7 +28,7 @@ Can Ergün 201611667
 
 * [Work Plan](https://drive.google.com/file/d/1pvg7bgtTbXqdKJP5RJcqZnX-8pn0QKYM/view)
 
-* [Test Plan]()
+* [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/Test_Plan_of_Asset_Man_System.pdf)
 
 
 
