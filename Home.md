@@ -34,4 +34,6 @@ Can Ergün 201611667
 
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/Afi%C5%9F.pdf)
 
+* [User Guide](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/USER%20GUIDE.pdf)
 
+* []()
