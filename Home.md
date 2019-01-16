@@ -30,7 +30,7 @@ Can Ergün 201611667
 
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/documents/Test_Plan_of_Asset_Man_System.pdf)
 
-* [Project Report Ceng408](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/Project_Report_CENG408.pdf)
+* [Project Report Ceng408](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/documents/Project_Report_CENG408.pdf)
 
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/documents/Afi%C5%9F.pdf)
 
