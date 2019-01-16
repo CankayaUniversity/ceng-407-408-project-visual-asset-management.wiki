@@ -36,6 +36,6 @@ Can Ergün 201611667
 
 * [User Guide](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/documents/USER%20GUIDE.pdf)
 
-* [Installation Guide](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/Installation%20Guide.pdf)
+* [Installation Guide](https://github.com/CankayaUniversity/ceng-407-408-project-visual-asset-management/blob/master/documents/Installation%20Guide.pdf)
 
 * [The Asset Management System Youtube ](https://www.youtube.com/watch?v=j6tyNglGn6U&feature=youtu.be)
